@@ -8,40 +8,359 @@
       name="description"
       content="A deployable showcase for production-shaped AI engineering prototypes, labs, and validation workflows."
     >
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="notebook.css">
+    <script src="app.js" defer></script>
   </head>
-  <body>
-    <header class="topbar">
+  <body id="overview">
+    <a href="#projects" class="skip">Skip to project index</a>
+    <header>
       <a class="brand" href="#overview" aria-label="AI Engineering Notebook home">
-        <span class="brand-mark" aria-hidden="true">AI</span>
-        <span>Engineering Notebook</span>
+        <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M6 3H28V29H6Z M2 9H10 M2 16H10 M2 23H10 M15 10H23 M15 15H21"/>
+        </svg>
+        pablodcruz
       </a>
-      <nav aria-label="Primary navigation">
+      <nav aria-label="Primary">
         <a href="#projects">Projects</a>
         <a href="#labs">Labs</a>
         <a href="#validation">Validation</a>
         <a href="#deploy">Deploy</a>
       </nav>
+      <a class="repo" href="https://github.com/pablodcruz/ai-engineering-notebook/blob/main/README.md">Open README <span aria-hidden="true">↗︎</span></a>
     </header>
 
     <main>
-      <section id="overview" class="hero">
-        <div class="hero-copy">
-          <p class="eyebrow">Senior-engineer review surface</p>
-          <h1>Production-shaped AI prototypes, grounded labs, and a visible quality gate.</h1>
-          <p>
-            This workspace demonstrates practical AI engineering through constrained agents,
-            runnable RAG, developer-experience tooling, data pipelines, repeatable labs,
-            and automation that keeps the artifacts honest.
-          </p>
-          <div class="actions" aria-label="Primary actions">
-            <a class="button primary" href="https://github.com/pablodcruz/ai-engineering-notebook/blob/main/README.md">Open README</a>
-            <a class="button" href="agentic-workflow.html">Inspect Agent Traces</a>
+      <section class="cover" aria-labelledby="title">
+        <div>
+          <p class="label">Field notes &amp; experiments</p>
+          <h1 id="title">AI Engineering<br><em>Notebook</em></h1>
+          <p class="intro">Follow a support ticket from model suggestion to human review, inspect an agent’s decisions, or test a retrieval pipeline.</p>
+          <div class="actions">
+            <a href="#projects">Browse projects <span aria-hidden="true">↓</span></a>
+            <a href="agentic-workflow.html">Inspect agent traces <span aria-hidden="true">→</span></a>
           </div>
         </div>
 
-        <figure class="terminal-shot" aria-label="Workspace validation terminal output">
-          <figcaption>workspace quality gate</figcaption>
+        <svg class="drawing" viewBox="0 0 520 350" fill="none" aria-hidden="true">
+          <defs>
+            <pattern id="paper" width="16" height="16" patternUnits="userSpaceOnUse">
+              <path d="M0 16V0H16" stroke="#9eb7da" stroke-width="1"/>
+            </pattern>
+            <pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse">
+              <path d="M0 5L5 0" stroke="currentColor" stroke-width="1.2"/>
+            </pattern>
+            <path id="ring" d="M0 0c-18-12-14-38 1-32q9 4 7 18"/>
+          </defs>
+          <g transform="matrix(.92 -.36 .62 .56 39 133)" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+            <rect x="-1" y="37" width="294" height="296" rx="11" fill="url(#hatch)" stroke="none"/>
+            <rect y="20" width="290" height="299" rx="9" fill="currentColor"/>
+            <path d="M10 276v35h275q8 0 8-8V20H10Z" fill="#f9f7ef"/>
+            <path d="M12 302h267q7 0 7-7V32 M12 308h271q6 0 6-6V32" stroke-width="1"/>
+            <path d="M270 57h44v38h-44" fill="#f26736"/>
+            <path d="M270 103h44v38h-44" fill="#efc648"/>
+            <rect width="290" height="297" rx="9" fill="#fffef9"/>
+            <rect x="14" y="13" width="262" height="270" fill="url(#paper)" stroke="none"/>
+            <path d="M37 0v297" stroke="#e97454" stroke-width="1"/>
+            <g stroke-width="4" stroke-linecap="round">
+              <use href="#ring" x="16" y="30"/><use href="#ring" x="16" y="67"/>
+              <use href="#ring" x="16" y="104"/><use href="#ring" x="16" y="141"/>
+              <use href="#ring" x="16" y="178"/><use href="#ring" x="16" y="215"/>
+              <use href="#ring" x="16" y="252"/><use href="#ring" x="16" y="289"/>
+            </g>
+            <g fill="currentColor">
+              <path d="M60 32h102v10H60z M60 52h68v4H60z M60 246h55v4H60z M60 256h88v4H60z"/>
+              <circle cx="206" cy="38" r="5"/><circle cx="222" cy="38" r="5"/><circle cx="238" cy="38" r="5"/>
+            </g>
+            <g stroke-width="3">
+              <path d="M85 153H118V106H160 M118 153V200H160 M160 106H204V153H232 M160 200H204V153"/>
+              <circle cx="77" cy="153" r="17" fill="currentColor"/>
+              <path d="M159 79l26 27-26 27-26-27Z" fill="#ff733f"/>
+              <rect x="140" y="182" width="38" height="36" fill="#fffef9"/>
+              <circle cx="235" cy="153" r="17" fill="currentColor"/>
+              <path d="M227 153l6 6 10-12" stroke="white"/>
+            </g>
+          </g>
+          <g transform="translate(284 334) rotate(-18)" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+            <path d="M8 6l32-9h188v18H40Z" fill="url(#hatch)" stroke="none"/>
+            <path d="M0 0l32-10h184q13 10 0 20H32Z" fill="#ff733f"/>
+            <path d="M32 10l-4-6 4-4-4-5 4-5L0 0Z" fill="#fff3d2"/>
+            <path d="M0 0l12-4v8Z M32 4h162v6H32Z" fill="currentColor"/>
+            <path d="M32-4h162" stroke="#ffc998"/>
+            <path d="M190-10h12v20h-12z" fill="#fffef9"/>
+          </g>
+        </svg>
+      </section>
+
+      <section id="projects" aria-labelledby="index-title">
+        <div class="index-head">
+          <h2 id="index-title">Project index</h2>
+          <form role="search" hidden>
+            <label>
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="10" cy="10" r="7"/><path d="M15 15l7 7"/>
+              </svg>
+              <input type="search" aria-label="Search projects and evidence" placeholder="Search projects">
+            </label>
+            <output aria-live="polite"></output>
+          </form>
+        </div>
+        <div id="records">
+          <article id="project-1">
+            <details>
+              <summary>
+                <span class="number" aria-hidden="true">01</span>
+                <span class="name">Support Triage Review Console</span>
+                <span class="status">Live on Vercel</span>
+              </summary>
+              <div class="notes">
+                <h3>Verified workflow</h3>
+                <p>
+                  Turns a synthetic support ticket into a validated model suggestion and an
+                  explicit human-approved decision with visible operational evidence.
+                </p>
+                <ul>
+                  <li>Access-code live path limited to three synthetic cases</li>
+                  <li>Shared prompt and exact schema from the regression suite</li>
+                  <li>Open recorded mode plus a shared daily spend ceiling</li>
+                  <li>End-to-end provider success and safe failure diagnostics verified</li>
+                  <li>Browser-local accept/correct feedback with sanitized JSON export</li>
+                </ul>
+                <div class="references">
+                  <a href="https://ai-engineering-notebook.vercel.app/support-triage">Open live studio</a>
+                  <a href="prompt-regression-report.html">Inspect evaluation</a>
+                  <a href="feedback-candidate-report.html">Inspect feedback loop</a>
+                  <a href="deploy-support-triage.html">Deploy your own</a>
+                </div>
+              </div>
+            </details>
+            <a href="support-triage.html">Recorded mirror</a>
+          </article>
+          <article id="project-2">
+            <details>
+              <summary>
+                <span class="number" aria-hidden="true">02</span>
+                <span class="name">Mocked Zendesk-Style Support Adapter</span>
+                <span class="status">Runnable</span>
+              </summary>
+              <div class="notes">
+                <h3>Customer Integration</h3>
+                <p>
+                  Receives signed synthetic support webhooks, blocks replay, redacts PII,
+                  maps tickets into the triage workflow, and stops at a proposed update.
+                </p>
+                <ul>
+                  <li>Strict webhook and ticket contracts</li>
+                  <li>HMAC verification and duplicate-event protection</li>
+                  <li>No account, external service, or ticket mutation</li>
+                </ul>
+                <div class="references">
+                  <a href="https://github.com/pablodcruz/ai-engineering-notebook/blob/main/03-projects/zendesk-style-support-adapter.md">Read project record</a>
+                </div>
+              </div>
+            </details>
+            <a href="support-adapter.html">Integration traces</a>
+          </article>
+          <article id="project-3">
+            <details>
+              <summary>
+                <span class="number" aria-hidden="true">03</span>
+                <span class="name">Prompt Regression Runner</span>
+                <span class="status">Runnable</span>
+              </summary>
+              <div class="notes">
+                <h3>Prompt Evaluation</h3>
+                <p>
+                  Compares vague and structured prompts across the same support tickets,
+                  exposing schema, classification, grounding, and actionability regressions.
+                </p>
+                <ul>
+                  <li>15 fixed cases and eight checks per case</li>
+                  <li>Credential-free recorded baseline plus optional live adapter</li>
+                  <li>Facilitator guide for customer-facing enablement</li>
+                </ul>
+                <div class="references">
+                  <a href="feedback-candidate-report.html">Open feedback candidates</a>
+                  <a href="https://github.com/pablodcruz/ai-engineering-notebook/blob/main/04-explainers/prompt-evaluation-facilitator-guide.md">Open trainer guide</a>
+                </div>
+              </div>
+            </details>
+            <a href="prompt-regression-report.html">Open comparison</a>
+          </article>
+          <article id="project-4">
+            <details>
+              <summary>
+                <span class="number" aria-hidden="true">04</span>
+                <span class="name">Agentic Workflow Demo</span>
+                <span class="status">Runnable</span>
+              </summary>
+              <div class="notes">
+                <h3>Agents</h3>
+                <p>
+                  Uses narrow backlog tools, pauses before simulated mutations, refuses
+                  prohibited actions, and exposes every decision in a structured trace.
+                </p>
+                <ul>
+                  <li>Application-owned tool permissions</li>
+                  <li>Human approval checkpoint with defense in depth</li>
+                  <li>Behavioral evals for tools, sources, and refusals</li>
+                </ul>
+                <div class="references">
+                  <a href="https://github.com/pablodcruz/ai-engineering-notebook/blob/main/03-projects/agentic-workflow-demo.md">Read project record</a>
+                </div>
+              </div>
+            </details>
+            <a href="agentic-workflow.html">Open trace viewer</a>
+          </article>
+          <article id="project-5">
+            <details>
+              <summary>
+                <span class="number" aria-hidden="true">05</span>
+                <span class="name">Enablement Assistant RAG</span>
+                <span class="status">Runnable</span>
+              </summary>
+              <div class="notes">
+                <h3>RAG</h3>
+                <p>
+                  Answers from trusted markdown sources, returns citations, exposes retrieved
+                  context, and refuses unsupported questions.
+                </p>
+                <ul>
+                  <li>Source-aware chunking and retrieval</li>
+                  <li>Grounded answer contract</li>
+                  <li>Evaluation set for retrieval and refusal behavior</li>
+                </ul>
+                <div class="references">
+                  <a href="enablement-eval-report.html">View eval report</a>
+                  <a href="https://github.com/pablodcruz/ai-engineering-notebook/blob/main/03-projects/enablement-assistant-rag.md">Read project record</a>
+                </div>
+              </div>
+            </details>
+            <a href="enablement-assistant.html">Open demo</a>
+          </article>
+          <article id="project-6">
+            <details>
+              <summary>
+                <span class="number" aria-hidden="true">06</span>
+                <span class="name">Local AI Lab Runner</span>
+                <span class="status">Runnable</span>
+              </summary>
+              <div class="notes">
+                <h3>Developer Experience</h3>
+                <p>
+                  Checks local readiness, lab structure, runtime state, package imports,
+                  credentials, and checkpoint guidance before experiments begin.
+                </p>
+                <ul>
+                  <li>PASS/WARN/FAIL findings</li>
+                  <li>JSON output for automation</li>
+                  <li>Simulated failure modes for demos</li>
+                </ul>
+              </div>
+            </details>
+            <a href="https://github.com/pablodcruz/ai-engineering-notebook/blob/main/03-projects/local-ai-lab-runner.md">Read project record</a>
+          </article>
+          <article id="project-7">
+            <details>
+              <summary>
+                <span class="number" aria-hidden="true">07</span>
+                <span class="name">StreamFlow Phase 1</span>
+                <span class="status">Scaffolded</span>
+              </summary>
+              <div class="notes">
+                <h3>Data Engineering</h3>
+                <p>
+                  Containerized stream processing platform with a synthetic producer,
+                  Redpanda, Spark Structured Streaming, Airflow, and data quality rules.
+                </p>
+                <ul>
+                  <li>Kafka-compatible event flow</li>
+                  <li>Checkpointed Spark ingest and batch summary</li>
+                  <li>Rejected records with explicit reasons</li>
+                </ul>
+              </div>
+            </details>
+            <a href="streamflow-report.html">Open report</a>
+          </article>
+          <article id="project-8">
+            <details>
+              <summary>
+                <span class="number" aria-hidden="true">08</span>
+                <span class="name">StreamFlow Phase 2</span>
+                <span class="status">Scaffolded</span>
+              </summary>
+              <div class="notes">
+                <h3>Analytics Engineering</h3>
+                <p>
+                  Enterprise analytics pipeline with Snowflake Bronze, Silver, and
+                  Gold layers, Power BI measures, Airflow orchestration, and reconciliation checks.
+                </p>
+                <ul>
+                  <li>Medallion architecture SQL</li>
+                  <li>Gold star schema for reporting</li>
+                  <li>Dashboard QA and DAX contracts</li>
+                </ul>
+                <div class="references">
+                  <a href="streamflow-analytics-report.html">Open report</a>
+                </div>
+              </div>
+            </details>
+            <a href="streamflow-dashboard.html">Open dashboard</a>
+          </article>
+        </div>
+        <p id="empty" hidden>No matching projects. <button type="button">Clear search</button></p>
+      </section>
+
+      <section id="labs" aria-labelledby="labs-title">
+        <p class="label">Practice</p>
+        <h2 id="labs-title">Five guided labs</h2>
+        <p>Each lab includes prerequisites, an exercise, expected output, failure modes and a debrief. No external service is required for the baseline demos.</p>
+        <div class="reading-list">
+          <a href="https://github.com/pablodcruz/ai-engineering-notebook/blob/main/02-labs/prompt-engineering-lab.md">
+            <strong>Prompt Engineering Lab</strong>
+            <span>Turns vague prompts into task-specific workflows with constraints and comparison notes.</span>
+            <small>Structured outputs</small>
+          </a>
+          <a href="https://github.com/pablodcruz/ai-engineering-notebook/blob/main/02-labs/rag-lab.md">
+            <strong>RAG Lab</strong>
+            <span>Builds a retrieval pipeline, inspects chunks, returns citations, and handles missing coverage.</span>
+            <small>Grounded answers</small>
+          </a>
+          <a href="https://github.com/pablodcruz/ai-engineering-notebook/blob/main/02-labs/api-sdk-integration-lab.md">
+            <strong>API And SDK Integration Lab</strong>
+            <span>Separates credential, runtime, endpoint, and parsing failures from model behavior.</span>
+            <small>Environment readiness</small>
+          </a>
+          <a href="https://github.com/pablodcruz/ai-engineering-notebook/blob/main/02-labs/agents-tool-use-lab.md">
+            <strong>Agents Tool-Use Lab</strong>
+            <span>Defines narrow tools, logs observations, and enforces permissions and stop conditions.</span>
+            <small>Constrained autonomy</small>
+          </a>
+          <a href="https://github.com/pablodcruz/ai-engineering-notebook/blob/main/02-labs/troubleshooting-drills.md">
+            <strong>Troubleshooting Drills</strong>
+            <span>Practices timed debugging for credentials, environments, retrieval, output format, and loops.</span>
+            <small>Operational judgment</small>
+          </a>
+        </div>
+        <h3>Further reading: data pipelines</h3>
+        <div class="reading-list">
+          <a href="streamflow-report.html">
+            <strong>StreamFlow Phase 1</strong>
+            <span>Frames Kafka-compatible streaming, Spark processing, Airflow orchestration, and data quality checks.</span>
+            <small>Data engineering</small>
+          </a>
+          <a href="streamflow-analytics-report.html">
+            <strong>StreamFlow Phase 2</strong>
+            <span>Connects stream output to Snowflake medallion layers, Gold facts, Power BI measures, and reconciliation checks.</span>
+            <small>Analytics engineering</small>
+          </a>
+        </div>
+      </section>
+
+      <section id="validation" aria-labelledby="checks-title">
+        <p class="label">Quality gate</p>
+        <h2 id="checks-title">Verify the results</h2>
+        <details class="sample">
+          <summary>Sample validation output (not a live run)</summary>
           <pre><code>$ python scripts/validate_workspace.py
 enablement-assistant tests       PASS
 enablement-assistant eval        18/18
@@ -53,222 +372,7 @@ local-ai-lab-runner tests        PASS
 lab readiness checks             PASS
 
 All workspace validation checks passed.</code></pre>
-        </figure>
-      </section>
-
-      <section class="metrics" aria-label="Workspace metrics">
-        <article>
-          <strong>8</strong>
-          <span>Production-shaped projects</span>
-        </article>
-        <article>
-          <strong>5</strong>
-          <span>Standardized labs</span>
-        </article>
-        <article>
-          <strong>1</strong>
-          <span>Workspace validation command</span>
-        </article>
-        <article>
-          <strong>0</strong>
-          <span>Required external services for baseline demos</span>
-        </article>
-      </section>
-
-      <section id="projects" class="section">
-        <div class="section-heading">
-          <p class="eyebrow">Runnable projects</p>
-          <h2>Evidence over claims</h2>
-        </div>
-        <div class="project-grid">
-          <article class="project-card">
-            <div class="card-topline">
-              <span class="status">Live on Vercel</span>
-              <span>Verified workflow</span>
-            </div>
-            <h3>Support Triage Review Console</h3>
-            <p>
-              Turns a synthetic support ticket into a validated model suggestion and an
-              explicit human-approved decision with visible operational evidence.
-            </p>
-            <ul>
-              <li>Access-code live path limited to three synthetic cases</li>
-              <li>Shared prompt and exact schema from the regression suite</li>
-              <li>Open recorded mode plus a shared daily spend ceiling</li>
-              <li>End-to-end provider success and safe failure diagnostics verified</li>
-              <li>Browser-local accept/correct feedback with sanitized JSON export</li>
-            </ul>
-            <div class="card-actions">
-              <a href="https://ai-engineering-notebook.vercel.app/support-triage">Open live studio</a>
-              <a href="support-triage.html">Recorded mirror</a>
-              <a href="prompt-regression-report.html">Inspect evaluation</a>
-              <a href="feedback-candidate-report.html">Inspect feedback loop</a>
-              <a href="deploy-support-triage.html">Deploy your own</a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="card-topline">
-              <span class="status">Runnable</span>
-              <span>Customer Integration</span>
-            </div>
-            <h3>Mocked Zendesk-Style Support Adapter</h3>
-            <p>
-              Receives signed synthetic support webhooks, blocks replay, redacts PII,
-              maps tickets into the triage workflow, and stops at a proposed update.
-            </p>
-            <ul>
-              <li>Strict webhook and ticket contracts</li>
-              <li>HMAC verification and duplicate-event protection</li>
-              <li>No account, external service, or ticket mutation</li>
-            </ul>
-            <div class="card-actions">
-              <a href="support-adapter.html">Inspect integration traces</a>
-              <a href="https://github.com/pablodcruz/ai-engineering-notebook/blob/main/03-projects/zendesk-style-support-adapter.md">Read project record</a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="card-topline">
-              <span class="status">Runnable</span>
-              <span>Prompt Evaluation</span>
-            </div>
-            <h3>Prompt Regression Runner</h3>
-            <p>
-              Compares vague and structured prompts across the same support tickets,
-              exposing schema, classification, grounding, and actionability regressions.
-            </p>
-            <ul>
-              <li>15 fixed cases and eight checks per case</li>
-              <li>Credential-free recorded baseline plus optional live adapter</li>
-              <li>Facilitator guide for customer-facing enablement</li>
-            </ul>
-            <div class="card-actions">
-              <a href="prompt-regression-report.html">Open comparison</a>
-              <a href="feedback-candidate-report.html">Open feedback candidates</a>
-              <a href="https://github.com/pablodcruz/ai-engineering-notebook/blob/main/04-explainers/prompt-evaluation-facilitator-guide.md">Open trainer guide</a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="card-topline">
-              <span class="status">Runnable</span>
-              <span>Agents</span>
-            </div>
-            <h3>Agentic Workflow Demo</h3>
-            <p>
-              Uses narrow backlog tools, pauses before simulated mutations, refuses
-              prohibited actions, and exposes every decision in a structured trace.
-            </p>
-            <ul>
-              <li>Application-owned tool permissions</li>
-              <li>Human approval checkpoint with defense in depth</li>
-              <li>Behavioral evals for tools, sources, and refusals</li>
-            </ul>
-            <div class="card-actions">
-              <a href="agentic-workflow.html">Open trace viewer</a>
-              <a href="https://github.com/pablodcruz/ai-engineering-notebook/blob/main/03-projects/agentic-workflow-demo.md">Read project record</a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="card-topline">
-              <span class="status">Runnable</span>
-              <span>RAG</span>
-            </div>
-            <h3>Enablement Assistant RAG</h3>
-            <p>
-              Answers from trusted markdown sources, returns citations, exposes retrieved
-              context, and refuses unsupported questions.
-            </p>
-            <ul>
-              <li>Source-aware chunking and retrieval</li>
-              <li>Grounded answer contract</li>
-              <li>Evaluation set for retrieval and refusal behavior</li>
-            </ul>
-            <div class="card-actions">
-              <a href="enablement-assistant.html">Open demo</a>
-              <a href="enablement-eval-report.html">View eval report</a>
-              <a href="https://github.com/pablodcruz/ai-engineering-notebook/blob/main/03-projects/enablement-assistant-rag.md">Read project record</a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="card-topline">
-              <span class="status">Runnable</span>
-              <span>Developer Experience</span>
-            </div>
-            <h3>Local AI Lab Runner</h3>
-            <p>
-              Checks local readiness, lab structure, runtime state, package imports,
-              credentials, and checkpoint guidance before experiments begin.
-            </p>
-            <ul>
-              <li>PASS/WARN/FAIL findings</li>
-              <li>JSON output for automation</li>
-              <li>Simulated failure modes for demos</li>
-            </ul>
-            <a href="https://github.com/pablodcruz/ai-engineering-notebook/blob/main/03-projects/local-ai-lab-runner.md">Read project record</a>
-          </article>
-
-          <article class="project-card">
-            <div class="card-topline">
-              <span class="status">Scaffolded</span>
-              <span>Data Engineering</span>
-            </div>
-            <h3>StreamFlow Phase 1</h3>
-            <p>
-              Containerized stream processing platform with a synthetic producer,
-              Redpanda, Spark Structured Streaming, Airflow, and data quality rules.
-            </p>
-            <ul>
-              <li>Kafka-compatible event flow</li>
-              <li>Checkpointed Spark ingest and batch summary</li>
-              <li>Rejected records with explicit reasons</li>
-            </ul>
-            <a href="streamflow-report.html">Open report</a>
-          </article>
-
-          <article class="project-card">
-            <div class="card-topline">
-              <span class="status">Scaffolded</span>
-              <span>Analytics Engineering</span>
-            </div>
-            <h3>StreamFlow Phase 2</h3>
-            <p>
-              Enterprise analytics pipeline with Snowflake Bronze, Silver, and
-              Gold layers, Power BI measures, Airflow orchestration, and reconciliation checks.
-            </p>
-            <ul>
-              <li>Medallion architecture SQL</li>
-              <li>Gold star schema for reporting</li>
-              <li>Dashboard QA and DAX contracts</li>
-            </ul>
-            <div class="card-actions">
-              <a href="streamflow-dashboard.html">Open dashboard</a>
-              <a href="streamflow-analytics-report.html">Open report</a>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section id="labs" class="section split">
-        <div class="section-heading">
-          <p class="eyebrow">Labs</p>
-          <h2>Repeatable learning loops</h2>
-          <p>
-            Each lab follows the same readiness contract: objectives, prerequisites,
-            setup, exercise, expected output, failure modes, build notes, and debrief.
-          </p>
-        </div>
-        <div class="lab-list" id="lab-list"></div>
-      </section>
-
-      <section id="validation" class="section">
-        <div class="section-heading">
-          <p class="eyebrow">Quality gate</p>
-          <h2>What senior reviewers can trust quickly</h2>
-        </div>
+        </details>
         <div class="evidence-grid">
           <article>
             <h3>Single command</h3>
@@ -323,7 +427,5 @@ All workspace validation checks passed.</code></pre>
       <span>AI Engineering Notebook</span>
       <a href="https://github.com/pablodcruz/ai-engineering-notebook/blob/main/06-showcase/showcase-index.md">Showcase Index</a>
     </footer>
-
-    <script src="app.js"></script>
   </body>
 </html>
